@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">LastMile Service Intelligence pipeline architecture</title>
+  <desc id="desc">Diagram showing raw CSV data flowing through Python validation and ETL into a SQL warehouse, BI exports, and dashboard outputs.</desc>
+  <rect width="1280" height="720" fill="#f5f7fa"/>
+  <rect x="48" y="42" width="1184" height="636" rx="8" fill="#ffffff" stroke="#d8dee8"/>
+  <text x="80" y="104" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#17212b">LastMile Service Intelligence</text>
+  <text x="80" y="137" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#667085">Python ETL, SQL analytics, data quality checks, and BI-ready service operations reporting</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#344054"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #c9d2df; stroke-width: 2; }
+      .accent { fill: #f96302; }
+      .blue { fill: #2563eb; }
+      .green { fill: #16803c; }
+      .label { font-family: Arial, Helvetica, sans-serif; font-size: 22px; font-weight: 700; fill: #17212b; }
+      .copy { font-family: Arial, Helvetica, sans-serif; font-size: 16px; fill: #667085; }
+      .small { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #667085; }
+      .flow { stroke: #344054; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <g transform="translate(80 210)">
+    <rect class="box" width="220" height="132" rx="8"/>
+    <rect class="accent" width="220" height="8" rx="4"/>
+    <text class="label" x="24" y="48">Raw Data</text>
+    <text class="copy" x="24" y="78">support_tickets.csv</text>
+    <text class="copy" x="24" y="103">deliveries.csv</text>
+  </g>
+
+  <path class="flow" d="M315 276 H405"/>
+
+  <g transform="translate(420 190)">
+    <rect class="box" width="240" height="172" rx="8"/>
+    <rect class="blue" width="240" height="8" rx="4"/>
+    <text class="label" x="24" y="48">Python Pipeline</text>
+    <text class="copy" x="24" y="78">Generate seed data</text>
+    <text class="copy" x="24" y="103">Validate quality rules</text>
+    <text class="copy" x="24" y="128">Load warehouse</text>
+    <text class="copy" x="24" y="153">Record ETL audit</text>
+  </g>
+
+  <path class="flow" d="M675 276 H765"/>
+
+  <g transform="translate(780 210)">
+    <rect class="box" width="220" height="132" rx="8"/>
+    <rect class="green" width="220" height="8" rx="4"/>
+    <text class="label" x="24" y="48">SQL Warehouse</text>
+    <text class="copy" x="24" y="78">SQLite locally</text>
+    <text class="copy" x="24" y="103">T-SQL ready design</text>
+  </g>
+
+  <path class="flow" d="M890 352 V438"/>
+
+  <g transform="translate(680 452)">
+    <rect class="box" width="420" height="126" rx="8"/>
+    <rect class="accent" width="420" height="8" rx="4"/>
+    <text class="label" x="24" y="48">BI and Portfolio Outputs</text>
+    <text class="copy" x="24" y="78">CSV extracts for Tableau, SSRS, and Power BI</text>
+    <text class="copy" x="24" y="103">BigQuery-ready metric model and dashboard outputs</text>
+  </g>
+
+  <path class="flow" d="M540 362 V438 H670"/>
+
+  <g transform="translate(160 452)">
+    <rect class="box" width="360" height="126" rx="8"/>
+    <rect class="blue" width="360" height="8" rx="4"/>
+    <text class="label" x="24" y="48">Quality Gate</text>
+    <text class="copy" x="24" y="78">Required fields, duplicates, and valid dates</text>
+    <text class="copy" x="24" y="103">Status checks and fail-fast warehouse loading</text>
+  </g>
+
+  <text class="small" x="80" y="632">Built for a software engineer portfolio: Git-ready documentation, tests, runbook, data dictionary, and agile board.</text>
+</svg>
